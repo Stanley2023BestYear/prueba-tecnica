@@ -1,0 +1,26 @@
+﻿@model Prueba_Tecnica.ViewModels.RegisterViewModel
+<div class="Register_">
+<form asp-action="Register" method="post">
+    @Html.AntiForgeryToken()
+    <div>
+        <label><strong>Ingrese el nombre</strong></label>
+        <input class="Input_Register_Nombre" asp-for="Nombre" required/>
+        <span asp-validation-for="Nombre" class="text-danger"></span>
+    </div>
+    <div>
+        <label><strong>Ingrese el Email</strong></label>
+        <input class="Input_Register_Email" asp-for="Email" required/>
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+    <div>
+        <label><strong>Ingrese la contraseña</strong></label>
+        <input class="Input_Register_Password" asp-for="Password" required/>
+        <span asp-validation-for="Password" class="text-danger"></span>
+    </div>
+    <input class="BtnRegister_Login" type="submit" value="Crear"/>
+</form>
+
+@section Scripts{
+    <partial name="_ValidationScriptsPartial.cshtml" />
+}
+</div>

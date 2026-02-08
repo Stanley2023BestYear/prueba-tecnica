@@ -1,0 +1,24 @@
+﻿@model Prueba_Tecnica.ViewModels.LoginViewModel
+<div class="Login_">
+<form asp-action="Login" method="post">
+    
+    @Html.AntiForgeryToken()
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <div>
+        <label><strong>Email</strong></label>
+        <input class="Input-Login_Email" asp-for="Email"/>
+        <span asp-validation-for="Email" class="text-danger"></span>
+    </div>
+    <div>
+        <label><strong>Password</strong></label>
+        <input class="Input-Login_Password" asp-for="Password"/>
+        <span asp-validation-for="Password" class="text-danger"></span>
+    </div>
+        <input class="BtnRegister_Login" type="submit" value="Enviar" />
+</form>
+@section Scripts{
+    <partial name="_ValidationScriptsPartial" />
+    }
+</div>
+
+

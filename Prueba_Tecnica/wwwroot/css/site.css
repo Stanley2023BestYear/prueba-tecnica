@@ -1,0 +1,70 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+
+
+.Input-Login_Password {
+    margin-left: 1px;
+    margin-top:5px;
+}
+
+.Input-Login_Email{
+    margin-left: 30px ;
+    margin-top: 10px;
+}
+.Input_Register_Nombre{
+    margin-left:23px;
+    margin-top:2px;
+}
+.Input_Register_Email{
+    margin-left:41px;
+    margin-top: 5px;
+}
+.Input_Register_Password{
+    margin-top:5px;
+}
+.Register_ {
+    width: 600px;
+    height: 140px;
+    margin: 280px 570px;
+}
+
+.Login_ {
+    width: 570px;
+    height: 200px;
+    margin-left: 600px;
+    margin-top: 200px;
+}
+.BtnRegister_Login:hover {
+    outline: 2px double blue;
+}
+.BtnRegister_Login {
+    margin-top: 7px
+}
+
+.BtnSalir:hover{
+    outline:2px double blue;
+}
+.BtnGuardar:hover{
+    outline:2px double blue;
+}
